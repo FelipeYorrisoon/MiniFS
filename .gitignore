@@ -1,0 +1,15 @@
+# Compiled binaries
+minifs
+*.o
+*.a
+*.so
+
+# Virtual filesystem images
+*.img
+
+# Debug files
+*.core
+core
+
+# Editor
+.vscode/
